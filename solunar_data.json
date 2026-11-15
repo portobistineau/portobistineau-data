@@ -1,109 +1,4 @@
 {
-    "2026-11-07": {
-        "date": "2026-11-07",
-        "major_1_utc": "2026-11-07T16:38:53.247490Z",
-        "major_2_utc": "2026-11-08T05:01:42.497363Z",
-        "minor_1_utc": "2026-11-07T11:03:15.550407Z",
-        "minor_2_utc": "2026-11-07T22:07:52.279321Z",
-        "moon_rise_utc": "2026-11-07T11:03:15.550407Z",
-        "moon_set_utc": "2026-11-07T22:07:52.279321Z",
-        "moon_overhead_utc": "2026-11-07T16:38:53.247490Z",
-        "moon_underfoot_utc": "2026-11-08T05:01:42.497363Z",
-        "phase_moment_utc": null,
-        "phase_moment_type": null,
-        "moon_illum": 3.383,
-        "moon_age": 27.84
-    },
-    "2026-11-08": {
-        "date": "2026-11-08",
-        "major_1_utc": "2026-11-08T17:25:00.063755Z",
-        "major_2_utc": "2026-11-09T05:48:48.456158Z",
-        "minor_1_utc": "2026-11-08T12:03:46.069057Z",
-        "minor_2_utc": "2026-11-08T22:40:32.932842Z",
-        "moon_rise_utc": "2026-11-08T12:03:46.069057Z",
-        "moon_set_utc": "2026-11-08T22:40:32.932842Z",
-        "moon_overhead_utc": "2026-11-08T17:25:00.063755Z",
-        "moon_underfoot_utc": "2026-11-09T05:48:48.456158Z",
-        "phase_moment_utc": null,
-        "phase_moment_type": null,
-        "moon_illum": 0.803,
-        "moon_age": 28.84
-    },
-    "2026-11-09": {
-        "date": "2026-11-09",
-        "major_1_utc": "2026-11-09T18:13:08.203424Z",
-        "major_2_utc": null,
-        "minor_1_utc": "2026-11-09T13:04:25.271353Z",
-        "minor_2_utc": "2026-11-09T23:17:24.651930Z",
-        "moon_rise_utc": "2026-11-09T13:04:25.271353Z",
-        "moon_set_utc": "2026-11-09T23:17:24.651930Z",
-        "moon_overhead_utc": "2026-11-09T18:13:08.203424Z",
-        "moon_underfoot_utc": null,
-        "phase_moment_utc": "2026-11-09T07:02:03.113023Z",
-        "phase_moment_type": "New Moon",
-        "moon_illum": 0.23,
-        "moon_age": 0.31
-    },
-    "2026-11-10": {
-        "date": "2026-11-10",
-        "major_1_utc": "2026-11-10T06:37:57.642082Z",
-        "major_2_utc": "2026-11-10T19:03:12.841374Z",
-        "minor_1_utc": "2026-11-10T14:04:11.276659Z",
-        "minor_2_utc": "2026-11-10T23:59:21.893613Z",
-        "moon_rise_utc": "2026-11-10T14:04:11.276659Z",
-        "moon_set_utc": "2026-11-10T23:59:21.893613Z",
-        "moon_overhead_utc": "2026-11-10T19:03:12.841374Z",
-        "moon_underfoot_utc": "2026-11-10T06:37:57.642082Z",
-        "phase_moment_utc": null,
-        "phase_moment_type": null,
-        "moon_illum": 1.604,
-        "moon_age": 1.31
-    },
-    "2026-11-11": {
-        "date": "2026-11-11",
-        "major_1_utc": "2026-11-11T07:28:47.729404Z",
-        "major_2_utc": "2026-11-11T19:54:34.467066Z",
-        "minor_1_utc": "2026-11-11T15:01:22.708007Z",
-        "minor_2_utc": "2026-11-12T00:46:42.796801Z",
-        "moon_rise_utc": "2026-11-11T15:01:22.708007Z",
-        "moon_set_utc": "2026-11-12T00:46:42.796801Z",
-        "moon_overhead_utc": "2026-11-11T19:54:34.467066Z",
-        "moon_underfoot_utc": "2026-11-11T07:28:47.729404Z",
-        "phase_moment_utc": null,
-        "phase_moment_type": null,
-        "moon_illum": 4.797,
-        "moon_age": 2.31
-    },
-    "2026-11-12": {
-        "date": "2026-11-12",
-        "major_1_utc": "2026-11-12T08:20:24.059422Z",
-        "major_2_utc": "2026-11-12T20:46:07.141828Z",
-        "minor_1_utc": "2026-11-12T15:54:11.064026Z",
-        "minor_2_utc": "2026-11-13T01:38:53.335383Z",
-        "moon_rise_utc": "2026-11-12T15:54:11.064026Z",
-        "moon_set_utc": "2026-11-13T01:38:53.335383Z",
-        "moon_overhead_utc": "2026-11-12T20:46:07.141828Z",
-        "moon_underfoot_utc": "2026-11-12T08:20:24.059422Z",
-        "phase_moment_utc": null,
-        "phase_moment_type": null,
-        "moon_illum": 9.622,
-        "moon_age": 3.31
-    },
-    "2026-11-13": {
-        "date": "2026-11-13",
-        "major_1_utc": "2026-11-13T09:11:34.820487Z",
-        "major_2_utc": "2026-11-13T21:36:39.437936Z",
-        "minor_1_utc": "2026-11-13T16:41:22.437778Z",
-        "minor_2_utc": "2026-11-14T02:34:31.590016Z",
-        "moon_rise_utc": "2026-11-13T16:41:22.437778Z",
-        "moon_set_utc": "2026-11-14T02:34:31.590016Z",
-        "moon_overhead_utc": "2026-11-13T21:36:39.437936Z",
-        "moon_underfoot_utc": "2026-11-13T09:11:34.820487Z",
-        "phase_moment_utc": null,
-        "phase_moment_type": null,
-        "moon_illum": 15.857,
-        "moon_age": 4.31
-    },
     "2026-11-14": {
         "date": "2026-11-14",
         "major_1_utc": "2026-11-14T10:01:15.149152Z",
@@ -117,7 +12,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 23.269,
-        "moon_age": 5.31
+        "moon_age": 5.207
     },
     "2026-11-15": {
         "date": "2026-11-15",
@@ -132,7 +27,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 31.625,
-        "moon_age": 6.31
+        "moon_age": 6.207
     },
     "2026-11-16": {
         "date": "2026-11-16",
@@ -147,7 +42,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 40.701,
-        "moon_age": 7.31
+        "moon_age": 7.207
     },
     "2026-11-17": {
         "date": "2026-11-17",
@@ -162,7 +57,7 @@
         "phase_moment_utc": "2026-11-17T11:47:45.057412Z",
         "phase_moment_type": "First Quarter",
         "moon_illum": 50.263,
-        "moon_age": 8.31
+        "moon_age": 8.207
     },
     "2026-11-18": {
         "date": "2026-11-18",
@@ -177,7 +72,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 60.049,
-        "moon_age": 9.31
+        "moon_age": 9.207
     },
     "2026-11-19": {
         "date": "2026-11-19",
@@ -192,7 +87,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 69.732,
-        "moon_age": 10.31
+        "moon_age": 10.207
     },
     "2026-11-20": {
         "date": "2026-11-20",
@@ -207,7 +102,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 78.895,
-        "moon_age": 11.31
+        "moon_age": 11.207
     },
     "2026-11-21": {
         "date": "2026-11-21",
@@ -222,7 +117,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 87.035,
-        "moon_age": 12.31
+        "moon_age": 12.207
     },
     "2026-11-22": {
         "date": "2026-11-22",
@@ -237,7 +132,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 93.586,
-        "moon_age": 13.31
+        "moon_age": 13.207
     },
     "2026-11-23": {
         "date": "2026-11-23",
@@ -252,7 +147,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 97.99,
-        "moon_age": 14.31
+        "moon_age": 14.207
     },
     "2026-11-24": {
         "date": "2026-11-24",
@@ -267,7 +162,7 @@
         "phase_moment_utc": "2026-11-24T14:53:29.238868Z",
         "phase_moment_type": "Full Moon",
         "moon_illum": 99.79,
-        "moon_age": 15.31
+        "moon_age": 15.207
     },
     "2026-11-25": {
         "date": "2026-11-25",
@@ -282,7 +177,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 98.717,
-        "moon_age": 16.31
+        "moon_age": 16.207
     },
     "2026-11-26": {
         "date": "2026-11-26",
@@ -297,7 +192,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 94.762,
-        "moon_age": 17.31
+        "moon_age": 17.207
     },
     "2026-11-27": {
         "date": "2026-11-27",
@@ -312,7 +207,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 88.193,
-        "moon_age": 18.31
+        "moon_age": 18.207
     },
     "2026-11-28": {
         "date": "2026-11-28",
@@ -327,7 +222,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 79.513,
-        "moon_age": 19.31
+        "moon_age": 19.207
     },
     "2026-11-29": {
         "date": "2026-11-29",
@@ -342,7 +237,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 69.375,
-        "moon_age": 20.31
+        "moon_age": 20.207
     },
     "2026-11-30": {
         "date": "2026-11-30",
@@ -357,7 +252,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 58.476,
-        "moon_age": 21.31
+        "moon_age": 21.207
     },
     "2026-12-01": {
         "date": "2026-12-01",
@@ -372,7 +267,7 @@
         "phase_moment_utc": "2026-12-01T06:08:35.454067Z",
         "phase_moment_type": "Last Quarter",
         "moon_illum": 47.468,
-        "moon_age": 22.31
+        "moon_age": 22.207
     },
     "2026-12-02": {
         "date": "2026-12-02",
@@ -387,7 +282,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 36.901,
-        "moon_age": 23.31
+        "moon_age": 23.207
     },
     "2026-12-03": {
         "date": "2026-12-03",
@@ -402,7 +297,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 27.201,
-        "moon_age": 24.31
+        "moon_age": 24.207
     },
     "2026-12-04": {
         "date": "2026-12-04",
@@ -417,7 +312,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 18.691,
-        "moon_age": 25.31
+        "moon_age": 25.207
     },
     "2026-12-05": {
         "date": "2026-12-05",
@@ -432,7 +327,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 11.605,
-        "moon_age": 26.31
+        "moon_age": 26.207
     },
     "2026-12-06": {
         "date": "2026-12-06",
@@ -447,7 +342,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 6.123,
-        "moon_age": 27.31
+        "moon_age": 27.207
     },
     "2026-12-07": {
         "date": "2026-12-07",
@@ -462,7 +357,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 2.373,
-        "moon_age": 28.31
+        "moon_age": 28.207
     },
     "2026-12-08": {
         "date": "2026-12-08",
@@ -477,7 +372,7 @@
         "phase_moment_utc": "2026-12-09T00:51:46.745556Z",
         "phase_moment_type": "New Moon",
         "moon_illum": 0.437,
-        "moon_age": 29.31
+        "moon_age": 29.207
     },
     "2026-12-09": {
         "date": "2026-12-09",
@@ -492,7 +387,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 0.344,
-        "moon_age": 0.779
+        "moon_age": 0.676
     },
     "2026-12-10": {
         "date": "2026-12-10",
@@ -507,7 +402,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 2.057,
-        "moon_age": 1.779
+        "moon_age": 1.676
     },
     "2026-12-11": {
         "date": "2026-12-11",
@@ -522,7 +417,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 5.487,
-        "moon_age": 2.779
+        "moon_age": 2.676
     },
     "2026-12-12": {
         "date": "2026-12-12",
@@ -537,7 +432,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 10.494,
-        "moon_age": 3.779
+        "moon_age": 3.676
     },
     "2026-12-13": {
         "date": "2026-12-13",
@@ -552,7 +447,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 16.913,
-        "moon_age": 4.779
+        "moon_age": 4.676
     },
     "2026-12-14": {
         "date": "2026-12-14",
@@ -567,7 +462,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 24.564,
-        "moon_age": 5.779
+        "moon_age": 5.676
     },
     "2026-12-15": {
         "date": "2026-12-15",
@@ -582,7 +477,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 33.255,
-        "moon_age": 6.779
+        "moon_age": 6.676
     },
     "2026-12-16": {
         "date": "2026-12-16",
@@ -597,7 +492,7 @@
         "phase_moment_utc": "2026-12-17T05:42:36.246929Z",
         "phase_moment_type": "First Quarter",
         "moon_illum": 42.772,
-        "moon_age": 7.779
+        "moon_age": 7.676
     },
     "2026-12-17": {
         "date": "2026-12-17",
@@ -612,7 +507,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 52.853,
-        "moon_age": 8.779
+        "moon_age": 8.676
     },
     "2026-12-18": {
         "date": "2026-12-18",
@@ -627,7 +522,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 63.154,
-        "moon_age": 9.779
+        "moon_age": 9.676
     },
     "2026-12-19": {
         "date": "2026-12-19",
@@ -642,7 +537,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 73.228,
-        "moon_age": 10.779
+        "moon_age": 10.676
     },
     "2026-12-20": {
         "date": "2026-12-20",
@@ -657,7 +552,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 82.516,
-        "moon_age": 11.779
+        "moon_age": 11.676
     },
     "2026-12-21": {
         "date": "2026-12-21",
@@ -672,7 +567,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 90.383,
-        "moon_age": 12.779
+        "moon_age": 12.676
     },
     "2026-12-22": {
         "date": "2026-12-22",
@@ -687,7 +582,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 96.185,
-        "moon_age": 13.779
+        "moon_age": 13.676
     },
     "2026-12-23": {
         "date": "2026-12-23",
@@ -702,7 +597,7 @@
         "phase_moment_utc": "2026-12-24T01:28:09.426493Z",
         "phase_moment_type": "Full Moon",
         "moon_illum": 99.377,
-        "moon_age": 14.779
+        "moon_age": 14.676
     },
     "2026-12-24": {
         "date": "2026-12-24",
@@ -717,7 +612,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 99.618,
-        "moon_age": 15.779
+        "moon_age": 15.676
     },
     "2026-12-25": {
         "date": "2026-12-25",
@@ -732,7 +627,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 96.85,
-        "moon_age": 16.779
+        "moon_age": 16.676
     },
     "2026-12-26": {
         "date": "2026-12-26",
@@ -747,7 +642,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 91.321,
-        "moon_age": 17.779
+        "moon_age": 17.676
     },
     "2026-12-27": {
         "date": "2026-12-27",
@@ -762,7 +657,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 83.53,
-        "moon_age": 18.779
+        "moon_age": 18.676
     },
     "2026-12-28": {
         "date": "2026-12-28",
@@ -777,7 +672,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 74.131,
-        "moon_age": 19.779
+        "moon_age": 19.676
     },
     "2026-12-29": {
         "date": "2026-12-29",
@@ -792,7 +687,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 63.808,
-        "moon_age": 20.779
+        "moon_age": 20.676
     },
     "2026-12-30": {
         "date": "2026-12-30",
@@ -807,7 +702,7 @@
         "phase_moment_utc": "2026-12-30T18:59:25.997485Z",
         "phase_moment_type": "Last Quarter",
         "moon_illum": 53.19,
-        "moon_age": 21.779
+        "moon_age": 21.676
     },
     "2026-12-31": {
         "date": "2026-12-31",
@@ -822,7 +717,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 42.789,
-        "moon_age": 22.779
+        "moon_age": 22.676
     },
     "2027-01-01": {
         "date": "2027-01-01",
@@ -837,7 +732,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 32.997,
-        "moon_age": 23.779
+        "moon_age": 23.676
     },
     "2027-01-02": {
         "date": "2027-01-02",
@@ -852,7 +747,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 24.112,
-        "moon_age": 24.779
+        "moon_age": 24.676
     },
     "2027-01-03": {
         "date": "2027-01-03",
@@ -867,7 +762,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 16.363,
-        "moon_age": 25.779
+        "moon_age": 25.676
     },
     "2027-01-04": {
         "date": "2027-01-04",
@@ -882,7 +777,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 9.943,
-        "moon_age": 26.779
+        "moon_age": 26.676
     },
     "2027-01-05": {
         "date": "2027-01-05",
@@ -897,7 +792,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 5.02,
-        "moon_age": 27.779
+        "moon_age": 27.676
     },
     "2027-01-06": {
         "date": "2027-01-06",
@@ -912,7 +807,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 1.732,
-        "moon_age": 28.779
+        "moon_age": 28.676
     },
     "2027-01-07": {
         "date": "2027-01-07",
@@ -927,7 +822,7 @@
         "phase_moment_utc": "2027-01-07T20:24:18.661490Z",
         "phase_moment_type": "New Moon",
         "moon_illum": 0.183,
-        "moon_age": 0.249
+        "moon_age": 0.146
     },
     "2027-01-08": {
         "date": "2027-01-08",
@@ -942,7 +837,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 0.425,
-        "moon_age": 1.249
+        "moon_age": 1.146
     },
     "2027-01-09": {
         "date": "2027-01-09",
@@ -957,7 +852,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 2.457,
-        "moon_age": 2.249
+        "moon_age": 2.146
     },
     "2027-01-10": {
         "date": "2027-01-10",
@@ -972,7 +867,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 6.225,
-        "moon_age": 3.249
+        "moon_age": 3.146
     },
     "2027-01-11": {
         "date": "2027-01-11",
@@ -987,7 +882,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 11.632,
-        "moon_age": 4.249
+        "moon_age": 4.146
     },
     "2027-01-12": {
         "date": "2027-01-12",
@@ -1002,7 +897,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 18.545,
-        "moon_age": 5.249
+        "moon_age": 5.146
     },
     "2027-01-13": {
         "date": "2027-01-13",
@@ -1017,7 +912,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 26.799,
-        "moon_age": 6.249
+        "moon_age": 6.146
     },
     "2027-01-14": {
         "date": "2027-01-14",
@@ -1032,7 +927,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 36.183,
-        "moon_age": 7.249
+        "moon_age": 7.146
     },
     "2027-01-15": {
         "date": "2027-01-15",
@@ -1047,7 +942,7 @@
         "phase_moment_utc": "2027-01-15T20:34:27.500416Z",
         "phase_moment_type": "First Quarter",
         "moon_illum": 46.424,
-        "moon_age": 8.249
+        "moon_age": 8.146
     },
     "2027-01-16": {
         "date": "2027-01-16",
@@ -1062,7 +957,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 57.157,
-        "moon_age": 9.249
+        "moon_age": 9.146
     },
     "2027-01-17": {
         "date": "2027-01-17",
@@ -1077,7 +972,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 67.905,
-        "moon_age": 10.249
+        "moon_age": 10.146
     },
     "2027-01-18": {
         "date": "2027-01-18",
@@ -1092,7 +987,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 78.076,
-        "moon_age": 11.249
+        "moon_age": 11.146
     },
     "2027-01-19": {
         "date": "2027-01-19",
@@ -1107,7 +1002,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 86.995,
-        "moon_age": 12.249
+        "moon_age": 12.146
     },
     "2027-01-20": {
         "date": "2027-01-20",
@@ -1122,7 +1017,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 93.976,
-        "moon_age": 13.249
+        "moon_age": 13.146
     },
     "2027-01-21": {
         "date": "2027-01-21",
@@ -1137,7 +1032,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 98.432,
-        "moon_age": 14.249
+        "moon_age": 14.146
     },
     "2027-01-22": {
         "date": "2027-01-22",
@@ -1152,7 +1047,7 @@
         "phase_moment_utc": "2027-01-22T12:17:18.258248Z",
         "phase_moment_type": "Full Moon",
         "moon_illum": 99.98,
-        "moon_age": 15.249
+        "moon_age": 15.146
     },
     "2027-01-23": {
         "date": "2027-01-23",
@@ -1167,7 +1062,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 98.523,
-        "moon_age": 16.249
+        "moon_age": 16.146
     },
     "2027-01-24": {
         "date": "2027-01-24",
@@ -1182,7 +1077,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 94.265,
-        "moon_age": 17.249
+        "moon_age": 17.146
     },
     "2027-01-25": {
         "date": "2027-01-25",
@@ -1197,7 +1092,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 87.655,
-        "moon_age": 18.249
+        "moon_age": 18.146
     },
     "2027-01-26": {
         "date": "2027-01-26",
@@ -1212,7 +1107,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 79.291,
-        "moon_age": 19.249
+        "moon_age": 19.146
     },
     "2027-01-27": {
         "date": "2027-01-27",
@@ -1227,7 +1122,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 69.799,
-        "moon_age": 20.249
+        "moon_age": 20.146
     },
     "2027-01-28": {
         "date": "2027-01-28",
@@ -1242,7 +1137,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 59.758,
-        "moon_age": 21.249
+        "moon_age": 21.146
     },
     "2027-01-29": {
         "date": "2027-01-29",
@@ -1257,7 +1152,7 @@
         "phase_moment_utc": "2027-01-29T10:55:24.403898Z",
         "phase_moment_type": "Last Quarter",
         "moon_illum": 49.644,
-        "moon_age": 22.249
+        "moon_age": 22.146
     },
     "2027-01-30": {
         "date": "2027-01-30",
@@ -1272,7 +1167,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 39.833,
-        "moon_age": 23.249
+        "moon_age": 23.146
     },
     "2027-01-31": {
         "date": "2027-01-31",
@@ -1287,7 +1182,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 30.616,
-        "moon_age": 24.249
+        "moon_age": 24.146
     },
     "2027-02-01": {
         "date": "2027-02-01",
@@ -1302,7 +1197,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 22.237,
-        "moon_age": 25.249
+        "moon_age": 25.146
     },
     "2027-02-02": {
         "date": "2027-02-02",
@@ -1317,7 +1212,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 14.91,
-        "moon_age": 26.249
+        "moon_age": 26.146
     },
     "2027-02-03": {
         "date": "2027-02-03",
@@ -1332,7 +1227,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 8.842,
-        "moon_age": 27.249
+        "moon_age": 27.146
     },
     "2027-02-04": {
         "date": "2027-02-04",
@@ -1347,7 +1242,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 4.227,
-        "moon_age": 28.249
+        "moon_age": 28.146
     },
     "2027-02-05": {
         "date": "2027-02-05",
@@ -1362,7 +1257,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 1.241,
-        "moon_age": 29.249
+        "moon_age": 29.146
     },
     "2027-02-06": {
         "date": "2027-02-06",
@@ -1377,7 +1272,7 @@
         "phase_moment_utc": "2027-02-06T15:56:02.501879Z",
         "phase_moment_type": "New Moon",
         "moon_illum": 0.024,
-        "moon_age": 0.718
+        "moon_age": 0.615
     },
     "2027-02-07": {
         "date": "2027-02-07",
@@ -1392,7 +1287,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 0.67,
-        "moon_age": 1.718
+        "moon_age": 1.615
     },
     "2027-02-08": {
         "date": "2027-02-08",
@@ -1407,7 +1302,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 3.211,
-        "moon_age": 2.718
+        "moon_age": 2.615
     },
     "2027-02-09": {
         "date": "2027-02-09",
@@ -1422,7 +1317,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 7.621,
-        "moon_age": 3.718
+        "moon_age": 3.615
     },
     "2027-02-10": {
         "date": "2027-02-10",
@@ -1437,7 +1332,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 13.807,
-        "moon_age": 4.718
+        "moon_age": 4.615
     },
     "2027-02-11": {
         "date": "2027-02-11",
@@ -1452,7 +1347,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 21.617,
-        "moon_age": 5.718
+        "moon_age": 5.615
     },
     "2027-02-12": {
         "date": "2027-02-12",
@@ -1467,7 +1362,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 30.826,
-        "moon_age": 6.718
+        "moon_age": 6.615
     },
     "2027-02-13": {
         "date": "2027-02-13",
@@ -1482,7 +1377,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 41.129,
-        "moon_age": 7.718
+        "moon_age": 7.615
     },
     "2027-02-14": {
         "date": "2027-02-14",
@@ -1497,7 +1392,7 @@
         "phase_moment_utc": "2027-02-14T07:58:25.358644Z",
         "phase_moment_type": "First Quarter",
         "moon_illum": 52.125,
-        "moon_age": 8.718
+        "moon_age": 8.615
     },
     "2027-02-15": {
         "date": "2027-02-15",
@@ -1512,7 +1407,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 63.302,
-        "moon_age": 9.718
+        "moon_age": 9.615
     },
     "2027-02-16": {
         "date": "2027-02-16",
@@ -1527,7 +1422,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 74.045,
-        "moon_age": 10.718
+        "moon_age": 10.615
     },
     "2027-02-17": {
         "date": "2027-02-17",
@@ -1542,7 +1437,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 83.673,
-        "moon_age": 11.718
+        "moon_age": 11.615
     },
     "2027-02-18": {
         "date": "2027-02-18",
@@ -1557,7 +1452,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 91.51,
-        "moon_age": 12.718
+        "moon_age": 12.615
     },
     "2027-02-19": {
         "date": "2027-02-19",
@@ -1572,7 +1467,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 96.98,
-        "moon_age": 13.718
+        "moon_age": 13.615
     },
     "2027-02-20": {
         "date": "2027-02-20",
@@ -1587,7 +1482,7 @@
         "phase_moment_utc": "2027-02-20T23:23:34.366110Z",
         "phase_moment_type": "Full Moon",
         "moon_illum": 99.703,
-        "moon_age": 14.718
+        "moon_age": 14.615
     },
     "2027-02-21": {
         "date": "2027-02-21",
@@ -1602,7 +1497,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 99.56,
-        "moon_age": 15.718
+        "moon_age": 15.615
     },
     "2027-02-22": {
         "date": "2027-02-22",
@@ -1617,7 +1512,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 96.696,
-        "moon_age": 16.718
+        "moon_age": 16.615
     },
     "2027-02-23": {
         "date": "2027-02-23",
@@ -1632,7 +1527,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 91.472,
-        "moon_age": 17.718
+        "moon_age": 17.615
     },
     "2027-02-24": {
         "date": "2027-02-24",
@@ -1647,7 +1542,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 84.38,
-        "moon_age": 18.718
+        "moon_age": 18.615
     },
     "2027-02-25": {
         "date": "2027-02-25",
@@ -1662,7 +1557,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 75.956,
-        "moon_age": 19.718
+        "moon_age": 19.615
     },
     "2027-02-26": {
         "date": "2027-02-26",
@@ -1677,7 +1572,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 66.704,
-        "moon_age": 20.718
+        "moon_age": 20.615
     },
     "2027-02-27": {
         "date": "2027-02-27",
@@ -1692,7 +1587,7 @@
         "phase_moment_utc": "2027-02-28T05:16:25.492256Z",
         "phase_moment_type": "Last Quarter",
         "moon_illum": 57.06,
-        "moon_age": 21.718
+        "moon_age": 21.615
     },
     "2027-02-28": {
         "date": "2027-02-28",
@@ -1707,7 +1602,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 47.383,
-        "moon_age": 22.718
+        "moon_age": 22.615
     },
     "2027-03-01": {
         "date": "2027-03-01",
@@ -1722,7 +1617,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 37.967,
-        "moon_age": 23.718
+        "moon_age": 23.615
     },
     "2027-03-02": {
         "date": "2027-03-02",
@@ -1737,7 +1632,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 29.066,
-        "moon_age": 24.718
+        "moon_age": 24.615
     },
     "2027-03-03": {
         "date": "2027-03-03",
@@ -1752,7 +1647,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 20.921,
-        "moon_age": 25.718
+        "moon_age": 25.615
     },
     "2027-03-04": {
         "date": "2027-03-04",
@@ -1767,7 +1662,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 13.773,
-        "moon_age": 26.718
+        "moon_age": 26.615
     },
     "2027-03-05": {
         "date": "2027-03-05",
@@ -1782,7 +1677,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 7.871,
-        "moon_age": 27.718
+        "moon_age": 27.615
     },
     "2027-03-06": {
         "date": "2027-03-06",
@@ -1797,7 +1692,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 3.468,
-        "moon_age": 28.718
+        "moon_age": 28.615
     },
     "2027-03-07": {
         "date": "2027-03-07",
@@ -1812,7 +1707,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 0.799,
-        "moon_age": 0.187
+        "moon_age": 0.085
     },
     "2027-03-08": {
         "date": "2027-03-08",
@@ -1827,7 +1722,7 @@
         "phase_moment_utc": "2027-03-08T09:29:24.446189Z",
         "phase_moment_type": "New Moon",
         "moon_illum": 0.058,
-        "moon_age": 1.187
+        "moon_age": 1.085
     },
     "2027-03-09": {
         "date": "2027-03-09",
@@ -1842,7 +1737,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 1.378,
-        "moon_age": 2.187
+        "moon_age": 2.085
     },
     "2027-03-10": {
         "date": "2027-03-10",
@@ -1857,7 +1752,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 4.804,
-        "moon_age": 3.187
+        "moon_age": 3.085
     },
     "2027-03-11": {
         "date": "2027-03-11",
@@ -1872,7 +1767,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 10.285,
-        "moon_age": 4.187
+        "moon_age": 4.085
     },
     "2027-03-12": {
         "date": "2027-03-12",
@@ -1887,7 +1782,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 17.666,
-        "moon_age": 5.187
+        "moon_age": 5.085
     },
     "2027-03-13": {
         "date": "2027-03-13",
@@ -1902,7 +1797,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 26.691,
-        "moon_age": 6.187
+        "moon_age": 6.085
     },
     "2027-03-14": {
         "date": "2027-03-14",
@@ -1917,7 +1812,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 37.0,
-        "moon_age": 7.187
+        "moon_age": 7.085
     },
     "2027-03-15": {
         "date": "2027-03-15",
@@ -1932,7 +1827,7 @@
         "phase_moment_utc": "2027-03-15T16:25:07.072974Z",
         "phase_moment_type": "First Quarter",
         "moon_illum": 48.129,
-        "moon_age": 8.187
+        "moon_age": 8.085
     },
     "2027-03-16": {
         "date": "2027-03-16",
@@ -1947,7 +1842,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 59.523,
-        "moon_age": 9.187
+        "moon_age": 9.085
     },
     "2027-03-17": {
         "date": "2027-03-17",
@@ -1962,7 +1857,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 70.553,
-        "moon_age": 10.187
+        "moon_age": 10.085
     },
     "2027-03-18": {
         "date": "2027-03-18",
@@ -1977,7 +1872,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 80.559,
-        "moon_age": 11.187
+        "moon_age": 11.085
     },
     "2027-03-19": {
         "date": "2027-03-19",
@@ -1992,7 +1887,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 88.919,
-        "moon_age": 12.187
+        "moon_age": 12.085
     },
     "2027-03-20": {
         "date": "2027-03-20",
@@ -2007,7 +1902,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 95.12,
-        "moon_age": 13.187
+        "moon_age": 13.085
     },
     "2027-03-21": {
         "date": "2027-03-21",
@@ -2022,7 +1917,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 98.823,
-        "moon_age": 14.187
+        "moon_age": 14.085
     },
     "2027-03-22": {
         "date": "2027-03-22",
@@ -2037,7 +1932,7 @@
         "phase_moment_utc": "2027-03-22T10:43:43.217388Z",
         "phase_moment_type": "Full Moon",
         "moon_illum": 99.899,
-        "moon_age": 15.187
+        "moon_age": 15.085
     },
     "2027-03-23": {
         "date": "2027-03-23",
@@ -2052,7 +1947,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 98.428,
-        "moon_age": 16.187
+        "moon_age": 16.085
     },
     "2027-03-24": {
         "date": "2027-03-24",
@@ -2067,7 +1962,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 94.665,
-        "moon_age": 17.187
+        "moon_age": 17.085
     },
     "2027-03-25": {
         "date": "2027-03-25",
@@ -2082,7 +1977,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 88.978,
-        "moon_age": 18.187
+        "moon_age": 18.085
     },
     "2027-03-26": {
         "date": "2027-03-26",
@@ -2097,7 +1992,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 81.787,
-        "moon_age": 19.187
+        "moon_age": 19.085
     },
     "2027-03-27": {
         "date": "2027-03-27",
@@ -2112,7 +2007,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 73.511,
-        "moon_age": 20.187
+        "moon_age": 20.085
     },
     "2027-03-28": {
         "date": "2027-03-28",
@@ -2127,7 +2022,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 64.532,
-        "moon_age": 21.187
+        "moon_age": 21.085
     },
     "2027-03-29": {
         "date": "2027-03-29",
@@ -2142,7 +2037,7 @@
         "phase_moment_utc": "2027-03-30T00:53:51.014896Z",
         "phase_moment_type": "Last Quarter",
         "moon_illum": 55.183,
-        "moon_age": 22.187
+        "moon_age": 22.085
     },
     "2027-03-30": {
         "date": "2027-03-30",
@@ -2157,7 +2052,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 45.75,
-        "moon_age": 23.187
+        "moon_age": 23.085
     },
     "2027-03-31": {
         "date": "2027-03-31",
@@ -2172,7 +2067,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 36.491,
-        "moon_age": 24.187
+        "moon_age": 24.085
     },
     "2027-04-01": {
         "date": "2027-04-01",
@@ -2187,7 +2082,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 27.661,
-        "moon_age": 25.187
+        "moon_age": 25.085
     },
     "2027-04-02": {
         "date": "2027-04-02",
@@ -2202,7 +2097,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 19.534,
-        "moon_age": 26.187
+        "moon_age": 26.085
     },
     "2027-04-03": {
         "date": "2027-04-03",
@@ -2217,7 +2112,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 12.412,
-        "moon_age": 27.187
+        "moon_age": 27.085
     },
     "2027-04-04": {
         "date": "2027-04-04",
@@ -2232,7 +2127,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 6.625,
-        "moon_age": 28.187
+        "moon_age": 28.085
     },
     "2027-04-05": {
         "date": "2027-04-05",
@@ -2247,7 +2142,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 2.512,
-        "moon_age": 29.187
+        "moon_age": 29.085
     },
     "2027-04-06": {
         "date": "2027-04-06",
@@ -2262,7 +2157,7 @@
         "phase_moment_utc": "2027-04-06T23:51:05.048085Z",
         "phase_moment_type": "New Moon",
         "moon_illum": 0.382,
-        "moon_age": 0.657
+        "moon_age": 0.554
     },
     "2027-04-07": {
         "date": "2027-04-07",
@@ -2277,7 +2172,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 0.474,
-        "moon_age": 1.657
+        "moon_age": 1.554
     },
     "2027-04-08": {
         "date": "2027-04-08",
@@ -2292,7 +2187,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 2.919,
-        "moon_age": 2.657
+        "moon_age": 2.554
     },
     "2027-04-09": {
         "date": "2027-04-09",
@@ -2307,7 +2202,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 7.706,
-        "moon_age": 3.657
+        "moon_age": 3.554
     },
     "2027-04-10": {
         "date": "2027-04-10",
@@ -2322,7 +2217,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 14.675,
-        "moon_age": 4.657
+        "moon_age": 4.554
     },
     "2027-04-11": {
         "date": "2027-04-11",
@@ -2337,7 +2232,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 23.518,
-        "moon_age": 5.657
+        "moon_age": 5.554
     },
     "2027-04-12": {
         "date": "2027-04-12",
@@ -2352,7 +2247,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 33.795,
-        "moon_age": 6.657
+        "moon_age": 6.554
     },
     "2027-04-13": {
         "date": "2027-04-13",
@@ -2367,7 +2262,7 @@
         "phase_moment_utc": "2027-04-13T22:56:33.462325Z",
         "phase_moment_type": "First Quarter",
         "moon_illum": 44.964,
-        "moon_age": 7.657
+        "moon_age": 7.554
     },
     "2027-04-14": {
         "date": "2027-04-14",
@@ -2382,7 +2277,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 56.414,
-        "moon_age": 8.657
+        "moon_age": 8.554
     },
     "2027-04-15": {
         "date": "2027-04-15",
@@ -2397,7 +2292,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 67.511,
-        "moon_age": 9.657
+        "moon_age": 9.554
     },
     "2027-04-16": {
         "date": "2027-04-16",
@@ -2412,7 +2307,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 77.644,
-        "moon_age": 10.657
+        "moon_age": 10.554
     },
     "2027-04-17": {
         "date": "2027-04-17",
@@ -2427,7 +2322,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 86.275,
-        "moon_age": 11.657
+        "moon_age": 11.554
     },
     "2027-04-18": {
         "date": "2027-04-18",
@@ -2442,7 +2337,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 92.978,
-        "moon_age": 12.657
+        "moon_age": 12.554
     },
     "2027-04-19": {
         "date": "2027-04-19",
@@ -2457,7 +2352,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 97.47,
-        "moon_age": 13.657
+        "moon_age": 13.554
     },
     "2027-04-20": {
         "date": "2027-04-20",
@@ -2472,7 +2367,7 @@
         "phase_moment_utc": "2027-04-20T22:27:04.669995Z",
         "phase_moment_type": "Full Moon",
         "moon_illum": 99.62,
-        "moon_age": 14.657
+        "moon_age": 14.554
     },
     "2027-04-21": {
         "date": "2027-04-21",
@@ -2487,7 +2382,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 99.447,
-        "moon_age": 15.657
+        "moon_age": 15.554
     },
     "2027-04-22": {
         "date": "2027-04-22",
@@ -2502,7 +2397,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 97.1,
-        "moon_age": 16.657
+        "moon_age": 16.554
     },
     "2027-04-23": {
         "date": "2027-04-23",
@@ -2517,7 +2412,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 92.825,
-        "moon_age": 17.657
+        "moon_age": 17.554
     },
     "2027-04-24": {
         "date": "2027-04-24",
@@ -2532,7 +2427,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 86.929,
-        "moon_age": 18.657
+        "moon_age": 18.554
     },
     "2027-04-25": {
         "date": "2027-04-25",
@@ -2547,7 +2442,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 79.738,
-        "moon_age": 19.657
+        "moon_age": 19.554
     },
     "2027-04-26": {
         "date": "2027-04-26",
@@ -2562,7 +2457,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 71.57,
-        "moon_age": 20.657
+        "moon_age": 20.554
     },
     "2027-04-27": {
         "date": "2027-04-27",
@@ -2577,7 +2472,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 62.718,
-        "moon_age": 21.657
+        "moon_age": 21.554
     },
     "2027-04-28": {
         "date": "2027-04-28",
@@ -2592,7 +2487,7 @@
         "phase_moment_utc": "2027-04-28T20:17:46.138260Z",
         "phase_moment_type": "Last Quarter",
         "moon_illum": 53.444,
-        "moon_age": 22.657
+        "moon_age": 22.554
     },
     "2027-04-29": {
         "date": "2027-04-29",
@@ -2607,7 +2502,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 43.998,
-        "moon_age": 23.657
+        "moon_age": 23.554
     },
     "2027-04-30": {
         "date": "2027-04-30",
@@ -2622,7 +2517,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 34.641,
-        "moon_age": 24.657
+        "moon_age": 24.554
     },
     "2027-05-01": {
         "date": "2027-05-01",
@@ -2637,7 +2532,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 25.668,
-        "moon_age": 25.657
+        "moon_age": 25.554
     },
     "2027-05-02": {
         "date": "2027-05-02",
@@ -2652,7 +2547,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 17.43,
-        "moon_age": 26.657
+        "moon_age": 26.554
     },
     "2027-05-03": {
         "date": "2027-05-03",
@@ -2667,7 +2562,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 10.334,
-        "moon_age": 27.657
+        "moon_age": 27.554
     },
     "2027-05-04": {
         "date": "2027-05-04",
@@ -2682,7 +2577,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 4.821,
-        "moon_age": 28.657
+        "moon_age": 28.554
     },
     "2027-05-05": {
         "date": "2027-05-05",
@@ -2697,7 +2592,7 @@
         "phase_moment_utc": null,
         "phase_moment_type": null,
         "moon_illum": 1.322,
-        "moon_age": 0.126
+        "moon_age": 0.023
     },
     "2027-05-06": {
         "date": "2027-05-06",
@@ -2712,6 +2607,111 @@
         "phase_moment_utc": "2027-05-06T10:58:32.782125Z",
         "phase_moment_type": "New Moon",
         "moon_illum": 0.194,
-        "moon_age": 1.126
+        "moon_age": 1.023
+    },
+    "2027-05-07": {
+        "date": "2027-05-07",
+        "major_1_utc": "2027-05-07T06:49:36.522255Z",
+        "major_2_utc": "2027-05-07T19:19:50.472681Z",
+        "minor_1_utc": "2027-05-07T11:53:17.436095Z",
+        "minor_2_utc": "2027-05-08T02:51:32.702762Z",
+        "moon_rise_utc": "2027-05-07T11:53:17.436095Z",
+        "moon_set_utc": "2027-05-08T02:51:32.702762Z",
+        "moon_overhead_utc": "2027-05-07T19:19:50.472681Z",
+        "moon_underfoot_utc": "2027-05-07T06:49:36.522255Z",
+        "phase_moment_utc": null,
+        "phase_moment_type": null,
+        "moon_illum": 1.659,
+        "moon_age": 2.023
+    },
+    "2027-05-08": {
+        "date": "2027-05-08",
+        "major_1_utc": "2027-05-08T07:50:57.213506Z",
+        "major_2_utc": "2027-05-08T20:22:38.670105Z",
+        "minor_1_utc": "2027-05-08T12:48:28.033395Z",
+        "minor_2_utc": "2027-05-09T03:57:48.510114Z",
+        "moon_rise_utc": "2027-05-08T12:48:28.033395Z",
+        "moon_set_utc": "2027-05-09T03:57:48.510114Z",
+        "moon_overhead_utc": "2027-05-08T20:22:38.670105Z",
+        "moon_underfoot_utc": "2027-05-08T07:50:57.213506Z",
+        "phase_moment_utc": null,
+        "phase_moment_type": null,
+        "moon_illum": 5.754,
+        "moon_age": 3.023
+    },
+    "2027-05-09": {
+        "date": "2027-05-09",
+        "major_1_utc": "2027-05-09T08:54:33.051667Z",
+        "major_2_utc": "2027-05-09T21:26:17.389994Z",
+        "minor_1_utc": "2027-05-09T13:52:06.098269Z",
+        "minor_2_utc": "2027-05-10T04:56:55.988681Z",
+        "moon_rise_utc": "2027-05-09T13:52:06.098269Z",
+        "moon_set_utc": "2027-05-10T04:56:55.988681Z",
+        "moon_overhead_utc": "2027-05-09T21:26:17.389994Z",
+        "moon_underfoot_utc": "2027-05-09T08:54:33.051667Z",
+        "phase_moment_utc": null,
+        "phase_moment_type": null,
+        "moon_illum": 12.307,
+        "moon_age": 4.023
+    },
+    "2027-05-10": {
+        "date": "2027-05-10",
+        "major_1_utc": "2027-05-10T09:57:30.404567Z",
+        "major_2_utc": "2027-05-10T22:27:54.930916Z",
+        "minor_1_utc": "2027-05-10T15:01:27.122765Z",
+        "minor_2_utc": null,
+        "moon_rise_utc": "2027-05-10T15:01:27.122765Z",
+        "moon_set_utc": "2027-05-11T05:47:22.714237Z",
+        "moon_overhead_utc": "2027-05-10T22:27:54.930916Z",
+        "moon_underfoot_utc": "2027-05-10T09:57:30.404567Z",
+        "phase_moment_utc": null,
+        "phase_moment_type": null,
+        "moon_illum": 20.944,
+        "moon_age": 5.023
+    },
+    "2027-05-11": {
+        "date": "2027-05-11",
+        "major_1_utc": "2027-05-11T10:57:19.349052Z",
+        "major_2_utc": "2027-05-11T23:25:37.881805Z",
+        "minor_1_utc": "2027-05-11T05:47:22.770700Z",
+        "minor_2_utc": "2027-05-11T16:12:37.415750Z",
+        "moon_rise_utc": "2027-05-11T16:12:37.415750Z",
+        "moon_set_utc": "2027-05-11T05:47:22.770700Z",
+        "moon_overhead_utc": "2027-05-11T23:25:37.881805Z",
+        "moon_underfoot_utc": "2027-05-11T10:57:19.349052Z",
+        "phase_moment_utc": null,
+        "phase_moment_type": null,
+        "moon_illum": 31.133,
+        "moon_age": 6.023
+    },
+    "2027-05-12": {
+        "date": "2027-05-12",
+        "major_1_utc": "2027-05-12T11:52:50.001255Z",
+        "major_2_utc": "2027-05-13T00:18:59.353558Z",
+        "minor_1_utc": "2027-05-12T06:29:49.433013Z",
+        "minor_2_utc": "2027-05-12T17:22:32.085242Z",
+        "moon_rise_utc": "2027-05-12T17:22:32.085242Z",
+        "moon_set_utc": "2027-05-12T06:29:49.433013Z",
+        "moon_overhead_utc": "2027-05-13T00:18:59.353558Z",
+        "moon_underfoot_utc": "2027-05-12T11:52:50.001255Z",
+        "phase_moment_utc": "2027-05-13T04:43:47.853054Z",
+        "phase_moment_type": "First Quarter",
+        "moon_illum": 42.248,
+        "moon_age": 7.023
+    },
+    "2027-05-13": {
+        "date": "2027-05-13",
+        "major_1_utc": "2027-05-13T12:44:12.568170Z",
+        "major_2_utc": "2027-05-14T01:08:38.188263Z",
+        "minor_1_utc": "2027-05-13T07:06:05.999831Z",
+        "minor_2_utc": "2027-05-13T18:29:51.287483Z",
+        "moon_rise_utc": "2027-05-13T18:29:51.287483Z",
+        "moon_set_utc": "2027-05-13T07:06:05.999831Z",
+        "moon_overhead_utc": "2027-05-14T01:08:38.188263Z",
+        "moon_underfoot_utc": "2027-05-13T12:44:12.568170Z",
+        "phase_moment_utc": null,
+        "phase_moment_type": null,
+        "moon_illum": 53.629,
+        "moon_age": 8.023
     }
 }
